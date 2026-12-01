@@ -642,3 +642,8 @@ run_at_utc,site,category,product,detail,old,new,url
 2026-11-28T12:52:32+00:00,khaial,New products,Tom Ford Tuscan Leather,$24.99 | sizes: 120ml | type: Unisex | published: 2026-11-28,,,https://khaialperfumes.com/products/tom-ford-tuscan-leather
 2026-11-28T12:52:32+00:00,khaial,Product renamed,Tom Ford Black Orchid,Renamed,Black Orchid Tom Ford,Tom Ford Black Orchid,https://khaialperfumes.com/products/black-orchid-tom-ford
 2026-11-28T12:52:32+00:00,khaial,Collections,all-perfumes,Added to collection: Tom Ford Tuscan Leather,,,https://khaialperfumes.com/collections/all-perfumes
+2026-12-01T04:38:53+00:00,alchemi,Stock changes,Vanilla Sex,100 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/vanilla-sex-tom-ford
+2026-12-01T04:38:53+00:00,alchemi,Stock changes,Vanilla Sex,50 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/vanilla-sex-tom-ford
+2026-12-01T04:38:53+00:00,alchemi,Website text changes,/,Text removed,Vanilla Sex,,https://thisisalchemi.com/
+2026-12-01T04:38:53+00:00,alchemi,Website text changes,/pages/quiz,Text removed,Vanilla Sex,,https://thisisalchemi.com/pages/quiz
+2026-12-01T04:38:53+00:00,alchemi,Website text changes,/policies/refund-policy,Text removed,Vanilla Sex,,https://thisisalchemi.com/policies/refund-policy

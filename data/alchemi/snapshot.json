@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2026-11-30T15:12:48+00:00",
+ "fetched_at": "2026-12-01T04:39:03+00:00",
  "pages": {
   "/": {
    "images": [
@@ -63,7 +63,6 @@
     "/cdn/shop/files/7753398B-CE56-42C3-91D1-E6B462F671B5.jpg",
     "/cdn/shop/files/FFD27051-C193-49EC-A33F-622CE5AF6B15.jpg",
     "/cdn/shop/files/E07796AE-C3F3-4FE0-993F-7F7DE95BF37D.jpg",
-    "/cdn/shop/files/D9643BF8-F669-4F4B-8CA7-618F74FF5D99.jpg",
     "/cdn/shop/files/CBC22A91-61AD-4F86-84A4-5D29BFF789BB.jpg",
     "/cdn/shop/files/7298B9B6-F8BE-4552-9817-2BD0AAA2F0D2.jpg",
     "/cdn/shop/files/73EF6F63-0FE8-4428-B776-35C96D9D7CF6.jpg",
@@ -164,7 +163,6 @@
     "Acqua di Gio",
     "Y EDP",
     "Legend EDT",
-    "Vanilla Sex",
     "Eros",
     "Allure Homme Sport",
     "Ombre Leather",
@@ -310,7 +308,6 @@
     "/cdn/shop/files/7753398B-CE56-42C3-91D1-E6B462F671B5.jpg",
     "/cdn/shop/files/FFD27051-C193-49EC-A33F-622CE5AF6B15.jpg",
     "/cdn/shop/files/E07796AE-C3F3-4FE0-993F-7F7DE95BF37D.jpg",
-    "/cdn/shop/files/D9643BF8-F669-4F4B-8CA7-618F74FF5D99.jpg",
     "/cdn/shop/files/CBC22A91-61AD-4F86-84A4-5D29BFF789BB.jpg",
     "/cdn/shop/files/7298B9B6-F8BE-4552-9817-2BD0AAA2F0D2.jpg",
     "/cdn/shop/files/73EF6F63-0FE8-4428-B776-35C96D9D7CF6.jpg",
@@ -372,7 +369,6 @@
     "Acqua di Gio",
     "Y EDP",
     "Legend EDT",
-    "Vanilla Sex",
     "Eros",
     "Allure Homme Sport",
     "Ombre Leather",
@@ -462,7 +458,6 @@
     "/cdn/shop/files/7753398B-CE56-42C3-91D1-E6B462F671B5.jpg",
     "/cdn/shop/files/FFD27051-C193-49EC-A33F-622CE5AF6B15.jpg",
     "/cdn/shop/files/E07796AE-C3F3-4FE0-993F-7F7DE95BF37D.jpg",
-    "/cdn/shop/files/D9643BF8-F669-4F4B-8CA7-618F74FF5D99.jpg",
     "/cdn/shop/files/CBC22A91-61AD-4F86-84A4-5D29BFF789BB.jpg",
     "/cdn/shop/files/7298B9B6-F8BE-4552-9817-2BD0AAA2F0D2.jpg",
     "/cdn/shop/files/73EF6F63-0FE8-4428-B776-35C96D9D7CF6.jpg",
@@ -524,7 +519,6 @@
     "Acqua di Gio",
     "Y EDP",
     "Legend EDT",
-    "Vanilla Sex",
     "Eros",
     "Allure Homme Sport",
     "Ombre Leather",
@@ -13472,14 +13466,14 @@
    "url": "https://thisisalchemi.com/products/vanilla-sex-tom-ford",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200410",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300410",
