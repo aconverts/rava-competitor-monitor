@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2026-12-02T12:24:55+00:00",
+ "fetched_at": "2026-12-03T03:41:30+00:00",
  "pages": {
   "/": {
    "images": [
@@ -2640,14 +2640,14 @@
    "url": "https://thisisalchemi.com/products/stronger-with-you-powerfully",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "",
@@ -8352,7 +8352,7 @@
     "Floral",
     "Women"
    ],
-   "title": "No. 5 Parfum",
+   "title": "No. 5 Parfum 1921 Edition",
    "type": "Women's Perfume",
    "url": "https://thisisalchemi.com/products/chanel-no-5",
    "variants": {
@@ -13978,14 +13978,14 @@
    "url": "https://thisisalchemi.com/products/oudgasm-vanilla-oud-36-edp-intense-kayali",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200321",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300321",

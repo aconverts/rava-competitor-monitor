@@ -1,40 +1,17 @@
 # Competitor monitor report
-Run: 2026-12-02 12:24 UTC
+Run: 2026-12-03 03:41 UTC
 
 ## Alchemi (https://thisisalchemi.com)
-Products live: 416 | Changes: 28
+Products live: 416 | Changes: 5
 
-### Website text changes (27)
-- **/** | Text added | `-` → `BUY 2 GET 15% OFF` ([link](https://thisisalchemi.com/))
-- **/** | Text added | `-` → `BUY 3+ GET 20% OFF` ([link](https://thisisalchemi.com/))
-- **/** | Text added | `-` → `15% OFF` ([link](https://thisisalchemi.com/))
-- **/** | Text added | `-` → `GET 20% OFF` ([link](https://thisisalchemi.com/))
-- **/** | Text removed | `BLACK FRIDAY LIVE` → `-` ([link](https://thisisalchemi.com/))
-- **/** | Text removed | `BUY 2 GET 20% OFF` → `-` ([link](https://thisisalchemi.com/))
-- **/** | Text removed | `BUY 3+ GET 25% OFF` → `-` ([link](https://thisisalchemi.com/))
-- **/** | Text removed | `25% OFF` → `-` ([link](https://thisisalchemi.com/))
-- **/** | Text removed | `GET 25% OFF` → `-` ([link](https://thisisalchemi.com/))
-- **/pages/quiz** | Text added | `-` → `BUY 2 GET 15% OFF` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text added | `-` → `BUY 3+ GET 20% OFF` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text added | `-` → `15% OFF` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text added | `-` → `GET 20% OFF` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text removed | `BLACK FRIDAY LIVE` → `-` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text removed | `BUY 2 GET 20% OFF` → `-` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text removed | `BUY 3+ GET 25% OFF` → `-` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text removed | `25% OFF` → `-` ([link](https://thisisalchemi.com/pages/quiz))
-- **/pages/quiz** | Text removed | `GET 25% OFF` → `-` ([link](https://thisisalchemi.com/pages/quiz))
-- **/policies/refund-policy** | Text added | `-` → `BUY 2 GET 15% OFF` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text added | `-` → `BUY 3+ GET 20% OFF` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text added | `-` → `15% OFF` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text added | `-` → `GET 20% OFF` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text removed | `BLACK FRIDAY LIVE` → `-` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text removed | `BUY 2 GET 20% OFF` → `-` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text removed | `BUY 3+ GET 25% OFF` → `-` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text removed | `25% OFF` → `-` ([link](https://thisisalchemi.com/policies/refund-policy))
-- **/policies/refund-policy** | Text removed | `GET 25% OFF` → `-` ([link](https://thisisalchemi.com/policies/refund-policy))
+### Stock changes (4)
+- **Stronger With You Powerfully** | 100 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/stronger-with-you-powerfully))
+- **Stronger With You Powerfully** | 50 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/stronger-with-you-powerfully))
+- **Oudgasm Vanilla Oud | 36 EDP Intense** | 100 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/oudgasm-vanilla-oud-36-edp-intense-kayali))
+- **Oudgasm Vanilla Oud | 36 EDP Intense** | 50 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/oudgasm-vanilla-oud-36-edp-intense-kayali))
 
-### New banners / images on pages (1)
-- **/** | 2 new image(s): https://thisisalchemi.com/cdn/shop/files/IMG_8789.png, https://thisisalchemi.com/cdn/shop/files/IMG_9545.jpg ([link](https://thisisalchemi.com/))
+### Product renamed (1)
+- **No. 5 Parfum 1921 Edition** | Renamed | `No. 5 Parfum` → `No. 5 Parfum 1921 Edition` ([link](https://thisisalchemi.com/products/chanel-no-5))
 
 ## Khaial Perfumes (https://khaialperfumes.com)
 Products live: 116 | Changes: 0
