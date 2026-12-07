@@ -45,7 +45,7 @@
    "title": "WOMEN'S PERFUMES"
   }
  },
- "fetched_at": "2026-12-06T21:47:38+00:00",
+ "fetched_at": "2026-12-07T15:02:26+00:00",
  "pages": {
   "/": {
    "images": [
@@ -333,7 +333,7 @@
    "url": "https://khaialperfumes.com/products/stronger-with-you-powerfully",
    "variants": {
     "120ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "",
@@ -3111,8 +3111,8 @@
    "tom-ford-lost-cherry",
    "light-blue-for-men",
    "idole-lancome",
-   "bvlgari-man-in-black",
    "tom-ford-noir-extreme",
+   "bvlgari-man-in-black",
    "dolce-gabbana-king",
    "armani-code",
    "light-blue-for-women",
