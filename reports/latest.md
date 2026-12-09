@@ -1,16 +1,15 @@
 # Competitor monitor report
-Run: 2026-12-08 15:24 UTC
+Run: 2026-12-09 00:39 UTC
 
 ## Alchemi (https://thisisalchemi.com)
-Products live: 416 | Changes: 4
+Products live: 416 | Changes: 2
 
-### Stock changes (4)
-- **Boss Bottled Night** | 100 mL: BACK IN STOCK | `sold out` → `in stock` ([link](https://thisisalchemi.com/products/boss-bottled-night))
-- **Boss Bottled Night** | 50 mL: BACK IN STOCK | `sold out` → `in stock` ([link](https://thisisalchemi.com/products/boss-bottled-night))
-- **Pure XS For Her** | 100ml: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/pure-xs-paco-rabanne))
-- **Pure XS For Her** | 50ml: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/pure-xs-paco-rabanne))
+### Stock changes (2)
+- **Poeme** | 100 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/poeme-lancome))
+- **Poeme** | 50 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/poeme-lancome))
 
 ## Khaial Perfumes (https://khaialperfumes.com)
-Products live: 116 | Changes: 0
+Products live: 116 | Changes: 1
 
-No changes since last run.
+### Stock changes (1)
+- **Layton Parfums de Marly** | 120ml: SOLD OUT | `in stock` → `sold out` ([link](https://khaialperfumes.com/products/layton-parfums-de-marly))
