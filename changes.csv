@@ -724,3 +724,8 @@ run_at_utc,site,category,product,detail,old,new,url
 2026-12-09T00:39:46+00:00,alchemi,Stock changes,Poeme,100 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/poeme-lancome
 2026-12-09T00:39:46+00:00,alchemi,Stock changes,Poeme,50 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/poeme-lancome
 2026-12-09T00:39:46+00:00,khaial,Stock changes,Layton Parfums de Marly,120ml: SOLD OUT,in stock,sold out,https://khaialperfumes.com/products/layton-parfums-de-marly
+2026-12-09T17:48:58+00:00,alchemi,Stock changes,Terre d’Hermes Eau de Parfum Intense,100 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/terre-d-hermes-eau-de-parfum-intense
+2026-12-09T17:48:58+00:00,alchemi,Stock changes,Terre d’Hermes Eau de Parfum Intense,50 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/terre-d-hermes-eau-de-parfum-intense
+2026-12-09T17:48:58+00:00,alchemi,Product renamed,Philosykos Eau de Toilette,Renamed,Philosykos Eau de Toilette Diptyque,Philosykos Eau de Toilette,https://thisisalchemi.com/products/philosykos-eau-de-parfum-diptyque
+2026-12-09T17:48:58+00:00,alchemi,Product renamed,Chance EDT,Renamed,Chance ChaneI,Chance EDT,https://thisisalchemi.com/products/chanel-chance
+2026-12-09T17:48:58+00:00,alchemi,Description changed,Chance EDT,"REMOVED: Notes: | Hiacynth, | iris Middle Notes: | Jasmine, | Rose Base Notes: | Vetiver, | Vanilla  ADDED: notes are | Hiacynth | Iris; middle notes are | Jasmine | Rose; base notes are | Vetiver | Vanilla.",,,https://thisisalchemi.com/products/chanel-chance
