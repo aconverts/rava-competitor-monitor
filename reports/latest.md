@@ -1,14 +1,14 @@
 # Competitor monitor report
-Run: 2026-12-12 07:02 UTC
+Run: 2026-12-12 19:28 UTC
 
 ## Alchemi (https://thisisalchemi.com)
-Products live: 0 | Changes: 1
+Products live: 416 | Changes: 2
 
-### Errors (1)
-- **Alchemi** | Fetch failed: Failed to fetch https://thisisalchemi.com/products.json?limit=250&page=1: 403 Client Error: Forbidden for url: https://thisisalchemi.com/products.json?limit=250&page=1
+### Stock changes (2)
+- **All Of Me** | 100 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/all-of-me-narciso-rodriguez))
+- **All Of Me** | 50 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/all-of-me-narciso-rodriguez))
 
 ## Khaial Perfumes (https://khaialperfumes.com)
-Products live: 0 | Changes: 1
+Products live: 116 | Changes: 0
 
-### Errors (1)
-- **Khaial Perfumes** | Fetch failed: Failed to fetch https://khaialperfumes.com/products.json?limit=250&page=1: 403 Client Error: Forbidden for url: https://khaialperfumes.com/products.json?limit=250&page=1
+No changes since last run.
