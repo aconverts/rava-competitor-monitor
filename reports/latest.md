@@ -1,5 +1,5 @@
 # Competitor monitor report
-Run: 2026-12-13 18:58 UTC
+Run: 2026-12-14 04:59 UTC
 
 ## Alchemi (https://thisisalchemi.com)
 Products live: 416 | Changes: 0
