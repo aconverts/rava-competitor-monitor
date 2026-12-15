@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2026-12-14T20:41:36+00:00",
+ "fetched_at": "2026-12-15T11:22:34+00:00",
  "pages": {
   "/": {
    "images": [
@@ -15237,14 +15237,14 @@
    "url": "https://thisisalchemi.com/products/hugo-boss-women",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200451",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300451",
