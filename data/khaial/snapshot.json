@@ -45,7 +45,7 @@
    "title": "WOMEN'S PERFUMES"
   }
  },
- "fetched_at": "2026-12-17T18:58:13+00:00",
+ "fetched_at": "2026-12-18T10:28:04+00:00",
  "pages": {
   "/": {
    "images": [
@@ -2493,7 +2493,7 @@
    "url": "https://khaialperfumes.com/products/active-rush-for-men",
    "variants": {
     "defaulttitle": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 7.99,
      "sku": "",
