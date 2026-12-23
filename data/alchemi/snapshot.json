@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2026-12-22T20:22:56+00:00",
+ "fetched_at": "2026-12-23T11:22:13+00:00",
  "pages": {
   "/": {
    "images": [
@@ -13155,14 +13155,14 @@
    "url": "https://thisisalchemi.com/products/linstant-de-guerlain",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200268",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300268",
