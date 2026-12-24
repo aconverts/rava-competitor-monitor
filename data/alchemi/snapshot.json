@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2026-12-23T19:54:39+00:00",
+ "fetched_at": "2026-12-24T11:21:43+00:00",
  "pages": {
   "/": {
    "images": [
@@ -12802,14 +12802,14 @@
    "url": "https://thisisalchemi.com/products/ambre-nuit",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200026",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300026",
