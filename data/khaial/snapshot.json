@@ -45,7 +45,7 @@
    "title": "WOMEN'S PERFUMES"
   }
  },
- "fetched_at": "2026-12-24T19:56:18+00:00",
+ "fetched_at": "2026-12-25T11:27:02+00:00",
  "pages": {
   "/": {
    "images": [
@@ -405,7 +405,7 @@
    "url": "https://khaialperfumes.com/products/oud-maracuja",
    "variants": {
     "120ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "",
