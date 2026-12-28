@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2026-12-28T12:57:02+00:00",
+ "fetched_at": "2026-12-28T23:46:11+00:00",
  "pages": {
   "/": {
    "images": [
@@ -5816,14 +5816,14 @@
    "url": "https://thisisalchemi.com/products/la-nuit-de-lhomme-1",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200236",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300236",
