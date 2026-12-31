@@ -45,7 +45,7 @@
    "title": "WOMEN'S PERFUMES"
   }
  },
- "fetched_at": "2026-12-31T12:08:33+00:00",
+ "fetched_at": "2026-12-31T20:53:47+00:00",
  "pages": {
   "/": {
    "images": [
@@ -67,8 +67,8 @@
     "/cdn/shop/files/sayed_3bf27b8b-f740-4545-8047-73fcf488a8f2.png",
     "/cdn/shop/files/ramz-khaial.png",
     "/cdn/shop/files/iris_7c3038f0-95eb-4512-b4d4-60f9d94a9211.png",
-    "/cdn/shop/files/inferno_c58b4624-2a5c-448f-b0a9-6dc2bb033d2c.png",
     "/cdn/shop/files/melting-sugar_d8eb2c9d-647b-4736-a36c-0a9153195670.png",
+    "/cdn/shop/files/inferno_c58b4624-2a5c-448f-b0a9-6dc2bb033d2c.png",
     "/cdn/shop/files/preview_images/374c46c6d0c14cefafb46ef4f554bce7.thumbnail.0000000000.jpg",
     "/cdn/shop/files/Five-bottlefragrancesetontravertine.png",
     "/cdn/shop/files/Papaya_home_spray_on_travertine_console.png",
@@ -125,8 +125,8 @@
     "SAYED",
     "RAMZ KHAIAL",
     "IRIS",
-    "INFERNO",
     "MELTING SUGAR",
+    "INFERNO",
     "The Khaial Experience",
     "Fragrance is more than something you wear.",
     "It becomes something people associate with you.",
@@ -407,7 +407,7 @@
    "url": "https://khaialperfumes.com/products/oud-maracuja",
    "variants": {
     "120ml": {
-     "available": false,
+     "available": true,
      "compare_at": null,
      "price": 24.99,
      "sku": "",
@@ -3160,8 +3160,8 @@
    "sayed-for-men",
    "ramz-khaial-for-women-men",
    "iris",
-   "inferno",
-   "melting-sugar"
+   "melting-sugar",
+   "inferno"
   ]
  }
 }
