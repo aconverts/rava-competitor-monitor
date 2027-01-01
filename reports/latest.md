@@ -1,15 +1,14 @@
 # Competitor monitor report
-Run: 2026-12-31 20:53 UTC
+Run: 2027-01-01 12:35 UTC
 
 ## Alchemi (https://thisisalchemi.com)
-Products live: 416 | Changes: 2
+Products live: 0 | Changes: 1
 
-### Stock changes (2)
-- **Armani Code Sport** | 100 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/armani-code-sport-giorgio-armani))
-- **Armani Code Sport** | 50 mL: SOLD OUT | `in stock` → `sold out` ([link](https://thisisalchemi.com/products/armani-code-sport-giorgio-armani))
+### Errors (1)
+- **Alchemi** | Fetch failed: Failed to fetch https://thisisalchemi.com/products.json?limit=250&page=1: 403 Client Error: Forbidden for url: https://thisisalchemi.com/products.json?limit=250&page=1
 
 ## Khaial Perfumes (https://khaialperfumes.com)
-Products live: 116 | Changes: 1
+Products live: 0 | Changes: 1
 
-### Stock changes (1)
-- **Oud Maracuja** | 120ml: BACK IN STOCK | `sold out` → `in stock` ([link](https://khaialperfumes.com/products/oud-maracuja))
+### Errors (1)
+- **Khaial Perfumes** | Fetch failed: Failed to fetch https://khaialperfumes.com/products.json?limit=250&page=1: 403 Client Error: Forbidden for url: https://khaialperfumes.com/products.json?limit=250&page=1
