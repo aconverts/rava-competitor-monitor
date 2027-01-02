@@ -787,3 +787,5 @@ run_at_utc,site,category,product,detail,old,new,url
 2027-01-01T21:17:15+00:00,khaial,Website text changes,/,Text removed,© 2026 Khaial Perfumes,,https://khaialperfumes.com/
 2027-01-01T21:17:15+00:00,khaial,Website text changes,/pages/about,Text added,,© 2027 Khaial Perfumes,https://khaialperfumes.com/pages/about
 2027-01-01T21:17:15+00:00,khaial,Website text changes,/pages/about,Text removed,© 2026 Khaial Perfumes,,https://khaialperfumes.com/pages/about
+2027-01-02T11:17:19+00:00,alchemi,Stock changes,Roberto Cavalli Women,100 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/roberto-cavalli-women
+2027-01-02T11:17:19+00:00,alchemi,Stock changes,Roberto Cavalli Women,50 mL: SOLD OUT,in stock,sold out,https://thisisalchemi.com/products/roberto-cavalli-women

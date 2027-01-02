@@ -45,7 +45,7 @@
    "title": "Women's Section"
   }
  },
- "fetched_at": "2027-01-01T21:17:25+00:00",
+ "fetched_at": "2027-01-02T11:17:27+00:00",
  "pages": {
   "/": {
    "images": [
@@ -9082,14 +9082,14 @@
    "url": "https://thisisalchemi.com/products/roberto-cavalli-women",
    "variants": {
     "100ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 24.99,
      "sku": "200343",
      "title": "100 mL"
     },
     "50ml": {
-     "available": true,
+     "available": false,
      "compare_at": null,
      "price": 17.99,
      "sku": "300343",
